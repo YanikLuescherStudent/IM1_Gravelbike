@@ -509,7 +509,7 @@ p {
 
 /* 9. KLEINE BILDSCHIRME
    Der Entwurf ist für Desktop. Diese Regeln sorgen nur dafür, dass die Seite auf schmalen Fenstern nicht kaputtgeht. */
-@media (max-width: 768px) {
+@media (max-width: 960px) {
     .section,
     .site-header,
     .site-footer {
