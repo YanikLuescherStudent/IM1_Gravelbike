@@ -507,6 +507,11 @@ p {
     transition: transform 0.2s;
 }
 
+/* Im Dark-Mode springt die Kugel nach rechts */
+[data-theme="dark"] .toggle-theme::after {
+    transform: translateX(20px);
+}
+
 /* 9. KLEINE BILDSCHIRME
    Der Entwurf ist für Desktop. Diese Regeln sorgen nur dafür, dass die Seite auf schmalen Fenstern nicht kaputtgeht. */
 @media (max-width: 960px) {
