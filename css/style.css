@@ -507,4 +507,54 @@ p {
     transition: transform 0.2s;
 }
 
+/* 9. KLEINE BILDSCHIRME
+   Der Entwurf ist für Desktop. Diese Regeln sorgen nur dafür, dass die Seite auf schmalen Fenstern nicht kaputtgeht. */
+@media (max-width: 768px) {
+    .section,
+    .site-header,
+    .site-footer {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .site-header,
+    .site-footer,
+    .hero,
+    .ueber-mich,
+    .kontakt,
+    .formular-zeile {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .site-nav ul {
+        flex-wrap: wrap;
+    }
+
+    .hero-text,
+    .kontakt-einstieg {
+        flex: none;
+        width: 100%;
+    }
+
+    .hero-bild,
+    .formular,
+    .feld {
+        width: 100%;
+    }
+
+    .fakten,
+    .touren {
+        grid-template-columns: 1fr;
+    }
+
+    .ueber-mich-bild img {
+        height: auto;
+    }
+
+    h1,
+    .impressum h2 {
+        font-size: 40px;
+    }
+}
 
