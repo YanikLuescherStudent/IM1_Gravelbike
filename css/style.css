@@ -401,11 +401,6 @@ p {
     font: inherit;
     font-size: 14px;
     font-weight: 500;
-    cursor: pointer;
-}
-
-.formular button:hover {
-    opacity: 0.9;
 }
 
 .hinweis {
@@ -451,10 +446,6 @@ p {
 
 .impressum-box p {
     margin: 0 0 1.55em;
-}
-
-.impressum-box p:last-child {
-    margin-bottom: 0;
 }
 
 /* 8. FOOTER mit Light/Dark-Schalter */
@@ -508,7 +499,7 @@ p {
     content: "";
     position: absolute;
     top: 4px;
-    left: 4px; /* 4px Abstand wie im Entwurf */
+    left: 4px;
     width: 20px;
     height: 20px;
     border-radius: 50%;
@@ -516,17 +507,4 @@ p {
     transition: transform 0.2s;
 }
 
-/* Im Dark-Mode springt der Punkt nach rechts */
-.theme-toggle[aria-checked="true"]::after {
-    transform: translateX(20px);
-}
-
-/* Tastatur-Fokus sichtbar machen */
-a:focus-visible,
-button:focus-visible,
-input:focus-visible,
-textarea:focus-visible {
-    outline: 3px solid var(--accent);
-    outline-offset: 2px;
-}
 
